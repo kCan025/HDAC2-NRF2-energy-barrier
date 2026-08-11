@@ -2,7 +2,7 @@
 
 **Dear Editor, PLOS Computational Biology**
 
-We are pleased to submit our manuscript entitled **"Catalytic Incompatibility of the HDAC2-NRF2 Complex"** for consideration in PLOS Computational Biology. This manuscript is submitted on behalf of the corresponding author, Dr. Xinhe Huang.
+We are pleased to submit our manuscript entitled **"Catalytic incompatibility of the HDAC2-NRF2 complex"** for consideration in PLOS Computational Biology. This manuscript is submitted on behalf of the corresponding author, Dr. Xinhe Huang.
 
 ## The Problem
 
@@ -28,7 +28,7 @@ The catalytic incompatibility concept addresses a gap that structure prediction 
 
 ## Data Availability
 
-All computational analysis scripts, simulation parameters, and processed data are publicly available at GitHub (https://github.com/HDAC2-NRF2-study/HDAC2-NRF2-energy-barrier) and archived at Zenodo with a DOI upon acceptance. Raw MD trajectories will be deposited at Zenodo.
+All computational analysis scripts, simulation parameters, and processed data are publicly available at GitHub (https://github.com/kCan025/HDAC2-NRF2-energy-barrier) and archived at Zenodo with a DOI upon acceptance. Raw MD trajectories will be deposited at Zenodo.
 
 ## Declarations
 
@@ -39,6 +39,7 @@ We confirm that this manuscript has not been published elsewhere and is not unde
 1. **Dr. David Christianson** (University of Pennsylvania; davidc@pobox.upenn.edu) — Expert in HDAC structure, mechanism, and catalysis. Recommended based on his foundational work on zinc-dependent HDAC active site geometry (Christianson 2026, Annu Rev Biochem), which directly informs the catalytic framework of our study.
 2. **Dr. Benoît Roux** (University of Chicago; roux@uchicago.edu) — Expert in free energy calculations and umbrella sampling methodology; developer of foundational PMF theory cited in our work.
 3. **Dr. Pietro Cioni** (Consiglio Nazionale delle Ricerche, Italy; pietro.cioni@cnr.it) — Expert in protein-protein interactions and computational approaches to binding energetics in neurodegenerative disease contexts.
+4. **Dr. David Baker** (University of Washington; dabaker@uw.edu) — Pioneer in computational protein structure prediction and design (RoseTTAFold, Rosetta). Recommended for his deep expertise in evaluating the reliability of AI-based protein complex models and the constraint-based validation approach discussed in our manuscript.
 
 Thank you for considering our manuscript. We look forward to your response.
 
