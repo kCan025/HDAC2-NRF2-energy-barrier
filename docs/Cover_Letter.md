@@ -28,7 +28,7 @@ The catalytic incompatibility concept addresses a gap that structure prediction 
 
 ## Data Availability
 
-All computational analysis scripts, simulation parameters, and processed data are publicly available at GitHub (https://github.com/kCan025/HDAC2-NRF2-energy-barrier) and archived at Zenodo with a DOI upon acceptance. Raw MD trajectories will be deposited at Zenodo.
+All computational analysis scripts, simulation parameters, and processed data are publicly available at GitHub (https://github.com/kCan025/HDAC2-NRF2-energy-barrier) and archived at Zenodo (DOI: 10.5281/zenodo.21913535). Raw MD trajectories are available from the corresponding author upon reasonable request.
 
 ## Declarations
 
