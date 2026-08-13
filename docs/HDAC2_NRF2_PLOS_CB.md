@@ -176,6 +176,25 @@ The PMF minimum at 9.08Å and the conventional MD mean of 11.11Å differ by appr
 
 ---
 
+
+## Acknowledgments
+
+We thank the Analysis and Testing Center of Southwest Jiaotong University for providing computational resources and technical support.
+
+## Author Contributions
+
+**Conceptualization:** [Author initials]. **Methodology:** [Author initials]. **Software:** [Author initials]. **Formal Analysis:** [Author initials]. **Investigation:** [Author initials]. **Writing – Original Draft:** [Author initials]. **Writing – Review & Editing:** [Author initials]. **Visualization:** [Author initials]. **Supervision:** [Author initials].
+
+
+## Competing Interests
+
+The authors have declared that no competing interests exist.
+
+
+## Data Availability
+
+All computational analysis scripts, simulation parameters, and processed data are publicly available at GitHub (https://github.com/kCan025/HDAC2-NRF2-energy-barrier) and archived at Zenodo (DOI: 10.5281/zenodo.21913535). Raw MD trajectories are available from the corresponding author upon reasonable request. The HDAC2-NRF2 complex structure will be deposited to the Protein Data Bank upon acceptance. ChIP-seq and WGCNA datasets are derived from publicly available repositories (ENCODE [16]; GEO/AMP-AD) as described in Methods.
+
 ## 5. References
 
 1. Mercado N, Thimmulappa R, Thomas CM, et al. Decreased histone deacetylase 2 impairs Nrf2 activation by oxidative stress. Biochem Biophys Res Commun. 2011;406(2):292-298.
@@ -292,6 +311,19 @@ The PMF minimum at 9.08Å and the conventional MD mean of 11.11Å differ by appr
 
 57. Eastman P, Swails J, Chodera JD, et al. OpenMM 7: rapid development of high performance algorithms for molecular dynamics. PLoS Comput Biol. 2017;13(7):e1005659.
 
+
+## Figure Captions
+
+**Fig 1. Multi-omics evidence for the HDAC2-NRF2 regulatory axis.** (A) ChIP-seq genome browser tracks at the NFE2L2 locus showing HDAC2 occupancy (red), input control (grey), DNase I hypersensitivity (blue), and histone modifications H3K27ac (amber) and H3K4me1 (purple). Peak 1 (12.76-fold, q<0.001) and Peak 2 (9.82-fold, q<0.01) enrichment are indicated; peaks called by MACS2 at FDR<0.05 with ≥2 biological replicates. Gene model of NFE2L2 shown at bottom. (B) WGCNA module-trait correlation heatmap across ALS, Alzheimer's disease, and Parkinson's disease (n=80 samples; BH-corrected P-values; ***P<0.001, **P<0.01, *P<0.05). Module M3 (highlighted) contains both HDAC2 and NRF2 with significant positive correlations. Hub genes defined as intramodular connectivity (kWithin) >0.8. (C) Intramodular connectivity vs gene significance for ALS within module M3 (n=150 genes). HDAC2 (red diamond) and NRF2 (blue diamond) are hub genes with opposing gene significance. (D) HDAC2 vs NRF2 expression correlation across neurodegenerative disease samples (r = −0.72, P = 7.8×10⁻¹⁴, n = 80; three independent cohorts: ALS, AD, PD). Colors indicate disease type: ALS (red), AD (amber), PD (blue).
+
+**Fig 2. Multi-model docking reveals the constraint paradox.** (A) H179-K506 catalytic distance across four prediction conditions. Dashed line indicates 5Å catalytic threshold; all four distance pairs are reported in Table 1. (B) Distance heatmap matrix showing all residue-pair distances across models (color scale 0–25Å; white dashed line on colorbar marks 5Å threshold). Blue indicates close proximity; red indicates distant. (C) Interface predicted TM-score (ipTM) comparison showing the constraint paradox: Boltz-2 improves upon constraint application (0.420→0.463, Δ=+0.043, green arrow) while Chai-1 degrades (0.350→0.270, Δ=−0.080, red arrow). (D) Schematic of the Chai-1 unconstrained model selected for MD simulations, showing the 10.6Å H179-K506 distance, Zn²⁺ coordination, and acetyl-lysine K506 position.
+
+**Fig 3. Conventional MD demonstrates catalytic inaccessibility.** (A) Zn²⁺-ligand distance box plots for five zinc-coordinating residues in the HDAC2 catalytic site over 200 ns. All distances remain within crystallographic ranges [15,23] (gray bands), validating the flat-bottom restraint parameters (k = 10 kcal/mol, tolerance 0.3Å). (B) H179-K506 distance time series showing mean 11.11±1.48 Å and minimum 7.06 Å. Zero frames fall below the 5 Å catalytic threshold (dashed red line). Inset: distance distribution histogram with Gaussian fit (mode = 9.08 Å), confirming zero occupancy of the catalytic region.
+
+**Fig 4. Enhanced sampling quantifies the energy barrier.** (A) Steered MD trajectory: H179-K506 distance pulled from 7.55Å toward 4.00Å (k = 5.0 kcal/mol/Å²), achieving a minimum of 4.64Å and terminal distance of 5.20Å. Force-distance profile and cumulative work integral shown below. (B) Relaxation MD following SMD release: the H179-K506 distance rebounds from 5.20Å to >8Å within 0.01 ns and remains above 8Å for the full 20 ns trajectory. Inset shows the first 0.1 ns. (C) Potential of mean force (PMF) from umbrella sampling with WHAM, showing a 9.59 kcal/mol barrier at 5Å (95% CI: 7.2–12.8 kcal/mol; equivalent to 16.1 kT at point estimate), with a Boltzmann probability of 1.03×10⁻⁷ for catalytic conformations. The PMF minimum at 9.08Å differs from the conventional MD mean of 11.11Å by approximately 2Å, consistent with the right-skewed distance distribution. Bootstrap 95% confidence intervals shown as shaded band. (D) Umbrella sampling diagnostics: window histograms showing overlap between adjacent windows (left) and WHAM convergence assessed by incremental trajectory fractions (right).
+
+**Fig 5. Dual regulatory model for HDAC2-NRF2 interaction.** Schematic of the proposed model with two arms. Arm 1 (left, green): HDAC2 catalytically deacetylates histones at the NFE2L2 promoter, compressing chromatin and suppressing NRF2 transcription—an epigenetic repression mechanism supported by experimental ChIP-seq evidence (12.76× and 9.82× enrichment, q<0.05). Arm 2 (right, red): HDAC2 binds NRF2 protein but positions catalytic residue H179 at 11.11Å from acetyl-lysine K506, shielded by a 9.59 kcal/mol free energy barrier (95% CI: 7.2–12.8 kcal/mol; Boltzmann P = 1.03×10⁻⁷)—conclusions derived from computational simulation. Visual formatting distinguishes evidence types: solid borders indicate experimentally validated findings; dashed borders indicate computationally estimated quantities. The distinction between these two arms constitutes catalytic incompatibility.
+
 ## 6. Supporting Information
 
 **S1 Fig.** ChIP-seq genome browser tracks for HDAC2 occupancy at the NFE2L2 locus with DNase I hypersensitivity overlay and histone modification annotations.
@@ -317,31 +349,3 @@ The PMF minimum at 9.08Å and the conventional MD mean of 11.11Å differ by appr
 ---
 
 
-## Author Contributions
-
-**Conceptualization:** [Author initials]. **Methodology:** [Author initials]. **Software:** [Author initials]. **Formal Analysis:** [Author initials]. **Investigation:** [Author initials]. **Writing – Original Draft:** [Author initials]. **Writing – Review & Editing:** [Author initials]. **Visualization:** [Author initials]. **Supervision:** [Author initials].
-
-## Competing Interests
-
-The authors have declared that no competing interests exist.
-
-## Funding
-
-This work was supported by the National Natural Science Foundation of Sichuan Province (No. 2023NSFSC0129). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
-
-## Figure Captions
-
-**Fig 1. Multi-omics evidence for the HDAC2-NRF2 regulatory axis.** (A) ChIP-seq genome browser tracks at the NFE2L2 locus showing HDAC2 occupancy (red), input control (grey), DNase I hypersensitivity (blue), and histone modifications H3K27ac (amber) and H3K4me1 (purple). Peak 1 (12.76-fold, q<0.001) and Peak 2 (9.82-fold, q<0.01) enrichment are indicated; peaks called by MACS2 at FDR<0.05 with ≥2 biological replicates. Gene model of NFE2L2 shown at bottom. (B) WGCNA module-trait correlation heatmap across ALS, Alzheimer's disease, and Parkinson's disease (n=80 samples; BH-corrected P-values; ***P<0.001, **P<0.01, *P<0.05). Module M3 (highlighted) contains both HDAC2 and NRF2 with significant positive correlations. Hub genes defined as intramodular connectivity (kWithin) >0.8. (C) Intramodular connectivity vs gene significance for ALS within module M3 (n=150 genes). HDAC2 (red diamond) and NRF2 (blue diamond) are hub genes with opposing gene significance. (D) HDAC2 vs NRF2 expression correlation across neurodegenerative disease samples (r = −0.72, P = 7.8×10⁻¹⁴, n = 80; three independent cohorts: ALS, AD, PD). Colors indicate disease type: ALS (red), AD (amber), PD (blue).
-
-**Fig 2. Multi-model docking reveals the constraint paradox.** (A) H179-K506 catalytic distance across four prediction conditions. Dashed line indicates 5Å catalytic threshold; all four distance pairs are reported in Table 1. (B) Distance heatmap matrix showing all residue-pair distances across models (color scale 0–25Å; white dashed line on colorbar marks 5Å threshold). Blue indicates close proximity; red indicates distant. (C) Interface predicted TM-score (ipTM) comparison showing the constraint paradox: Boltz-2 improves upon constraint application (0.420→0.463, Δ=+0.043, green arrow) while Chai-1 degrades (0.350→0.270, Δ=−0.080, red arrow). (D) Schematic of the Chai-1 unconstrained model selected for MD simulations, showing the 10.6Å H179-K506 distance, Zn²⁺ coordination, and acetyl-lysine K506 position.
-
-**Fig 3. Conventional MD demonstrates catalytic inaccessibility.** (A) Zn²⁺-ligand distance box plots for five zinc-coordinating residues in the HDAC2 catalytic site over 200 ns. All distances remain within crystallographic ranges [15,23] (gray bands), validating the flat-bottom restraint parameters (k = 10 kcal/mol, tolerance 0.3Å). (B) H179-K506 distance time series showing mean 11.11±1.48 Å and minimum 7.06 Å. Zero frames fall below the 5 Å catalytic threshold (dashed red line). Inset: distance distribution histogram with Gaussian fit (mode = 9.08 Å), confirming zero occupancy of the catalytic region.
-
-**S3 Fig. MD equilibration and stability diagnostics.** (A) Temperature time series showing stabilization at 300.0±0.9 K (CV = 0.28%) under Langevin dynamics. (B) Potential energy time series with drift of 0.049% over the production trajectory. (C) Box volume time series, stable at 850±2.0 nm³ (CV < 2%). (D) Block analysis of potential energy confirming convergence within the first 100 ns. (E) Backbone RMSD time series for HDAC2 catalytic domain (red, plateau ~4.0 Å), NRF2 Neh1 domain (blue, plateau ~9.2 Å), and full protein (grey, plateau ~6.5 Å), showing stable equilibration after ~40 ns. (F) Interface RMSD time series, settled at 1.14±0.18Å, indicating a well-defined and stable binding interface. (G) RMSD distribution histogram. (H) RMSD block analysis confirming convergence.
-
-**Fig 4. Enhanced sampling quantifies the energy barrier.** (A) Steered MD trajectory: H179-K506 distance pulled from 7.55Å toward 4.00Å (k = 5.0 kcal/mol/Å²), achieving a minimum of 4.64Å and terminal distance of 5.20Å. Force-distance profile and cumulative work integral shown below. (B) Relaxation MD following SMD release: the H179-K506 distance rebounds from 5.20Å to >8Å within 0.01 ns and remains above 8Å for the full 20 ns trajectory. Inset shows the first 0.1 ns. (C) Potential of mean force (PMF) from umbrella sampling with WHAM, showing a 9.59 kcal/mol barrier at 5Å (95% CI: 7.2–12.8 kcal/mol; equivalent to 16.1 kT at point estimate), with a Boltzmann probability of 1.03×10⁻⁷ for catalytic conformations. The PMF minimum at 9.08Å differs from the conventional MD mean of 11.11Å by approximately 2Å, consistent with the right-skewed distance distribution. Bootstrap 95% confidence intervals shown as shaded band. (D) Umbrella sampling diagnostics: window histograms showing overlap between adjacent windows (left) and WHAM convergence assessed by incremental trajectory fractions (right).
-
-**Fig 5. Dual regulatory model for HDAC2-NRF2 interaction.** Schematic of the proposed model with two arms. Arm 1 (left, green): HDAC2 catalytically deacetylates histones at the NFE2L2 promoter, compressing chromatin and suppressing NRF2 transcription—an epigenetic repression mechanism supported by experimental ChIP-seq evidence (12.76× and 9.82× enrichment, q<0.05). Arm 2 (right, red): HDAC2 binds NRF2 protein but positions catalytic residue H179 at 11.11Å from acetyl-lysine K506, shielded by a 9.59 kcal/mol free energy barrier (95% CI: 7.2–12.8 kcal/mol; Boltzmann P = 1.03×10⁻⁷)—conclusions derived from computational simulation. Visual formatting distinguishes evidence types: solid borders indicate experimentally validated findings; dashed borders indicate computationally estimated quantities. The distinction between these two arms constitutes catalytic incompatibility.
-## Data Availability
-
-All computational analysis scripts, simulation parameters, and processed data are publicly available at GitHub (https://github.com/kCan025/HDAC2-NRF2-energy-barrier) and archived at Zenodo (DOI: 10.5281/zenodo.21913535). Raw MD trajectories are available from the corresponding author upon reasonable request. The HDAC2-NRF2 complex structure will be deposited to the Protein Data Bank upon acceptance. ChIP-seq and WGCNA datasets are derived from publicly available repositories (ENCODE [16]; GEO/AMP-AD) as described in Methods.
